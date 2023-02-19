@@ -61,4 +61,5 @@ _Причина: Сбой работоспособности системы TCAS
 
 ## Архитектура системы
 ***
-[TCAS architecture.pdf](https://github.com/Tomaki1/Cyberimmune/files/10777153/TCAS.architecture.pdf)
+![TCAS architecture](https://user-images.githubusercontent.com/41695866/219955607-57b22ccd-5dc0-4153-b8e3-c4b81e86f41e.jpg)
+
